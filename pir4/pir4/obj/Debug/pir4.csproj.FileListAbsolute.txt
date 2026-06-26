@@ -1,0 +1,10 @@
+C:\Users\Админ\source\repos\pir4\pir4\bin\Debug\pir4.exe.config
+C:\Users\Админ\source\repos\pir4\pir4\bin\Debug\pir4.exe
+C:\Users\Админ\source\repos\pir4\pir4\bin\Debug\pir4.pdb
+C:\Users\Админ\source\repos\pir4\pir4\obj\Debug\pir4.csproj.AssemblyReference.cache
+C:\Users\Админ\source\repos\pir4\pir4\obj\Debug\pir4.Form1.resources
+C:\Users\Админ\source\repos\pir4\pir4\obj\Debug\pir4.Properties.Resources.resources
+C:\Users\Админ\source\repos\pir4\pir4\obj\Debug\pir4.csproj.GenerateResource.cache
+C:\Users\Админ\source\repos\pir4\pir4\obj\Debug\pir4.csproj.CoreCompileInputs.cache
+C:\Users\Админ\source\repos\pir4\pir4\obj\Debug\pir4.exe
+C:\Users\Админ\source\repos\pir4\pir4\obj\Debug\pir4.pdb

@@ -1,0 +1,10 @@
+C:\Users\Админ\source\repos\pir\pir\bin\Debug\pir.exe.config
+C:\Users\Админ\source\repos\pir\pir\bin\Debug\pir.exe
+C:\Users\Админ\source\repos\pir\pir\bin\Debug\pir.pdb
+C:\Users\Админ\source\repos\pir\pir\obj\Debug\pir.csproj.AssemblyReference.cache
+C:\Users\Админ\source\repos\pir\pir\obj\Debug\pir.Form1.resources
+C:\Users\Админ\source\repos\pir\pir\obj\Debug\pir.Properties.Resources.resources
+C:\Users\Админ\source\repos\pir\pir\obj\Debug\pir.csproj.GenerateResource.cache
+C:\Users\Админ\source\repos\pir\pir\obj\Debug\pir.csproj.CoreCompileInputs.cache
+C:\Users\Админ\source\repos\pir\pir\obj\Debug\pir.exe
+C:\Users\Админ\source\repos\pir\pir\obj\Debug\pir.pdb
