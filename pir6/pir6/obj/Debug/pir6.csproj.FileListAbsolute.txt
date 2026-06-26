@@ -1,0 +1,10 @@
+C:\Users\Админ\source\repos\pir6\pir6\obj\Debug\pir6.csproj.AssemblyReference.cache
+C:\Users\Админ\source\repos\pir6\pir6\obj\Debug\pir6.Form1.resources
+C:\Users\Админ\source\repos\pir6\pir6\obj\Debug\pir6.Properties.Resources.resources
+C:\Users\Админ\source\repos\pir6\pir6\obj\Debug\pir6.csproj.GenerateResource.cache
+C:\Users\Админ\source\repos\pir6\pir6\obj\Debug\pir6.csproj.CoreCompileInputs.cache
+C:\Users\Админ\source\repos\pir6\pir6\bin\Debug\pir6.exe.config
+C:\Users\Админ\source\repos\pir6\pir6\bin\Debug\pir6.exe
+C:\Users\Админ\source\repos\pir6\pir6\bin\Debug\pir6.pdb
+C:\Users\Админ\source\repos\pir6\pir6\obj\Debug\pir6.exe
+C:\Users\Админ\source\repos\pir6\pir6\obj\Debug\pir6.pdb
